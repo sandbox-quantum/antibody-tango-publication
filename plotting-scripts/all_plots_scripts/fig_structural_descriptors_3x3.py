@@ -1,3 +1,9 @@
+# Copyright (c) 2026 SandboxAQ. All rights reserved.
+# SPDX-License-Identifier: MIT
+# Supporting code for "The Good, The Bad, and The Ugly of Antibody Design:
+# A Roadmap for Integrating Co-folding with Absolute Binding Free Energy
+# Calculations" (SandboxAQ). See the LICENSE file for full terms.
+
 """
 Combined 3×3 publication figure: structural descriptor distributions and charge
 error analysis for the ATM antibody-antigen benchmark systems (1BJ1, 1DQJ, 3HFM).

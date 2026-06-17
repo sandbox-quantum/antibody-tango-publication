@@ -34,32 +34,25 @@ complexes, using both crystallographic and AI co-folded structures.
 
 ```
 antibody-tango-publication/
-├── afm-scripts/                       # ColabFold / AlphaFold-Multimer run scripts
-│   └── 1dqj.sh
 ├── plotting-scripts/
-│   ├── all_plots_scripts/             # ★ canonical figure + metric pipeline (Protocol 1–4)
-│   │   ├── plot_2x2_1bj1_optimal.py
-│   │   ├── plot_3x3_extended_b1000.py
-│   │   ├── plot_2x2_1dqj_optimal.py
-│   │   ├── plot_1x2_1dqj_optimal.py
-│   │   ├── generate_heatmap.py
-│   │   ├── fig_structural_descriptors_3x3.py
-│   │   ├── metric_generation_scripts/ # rebuild metric JSONs from raw PDB ensembles
-│   │   ├── data/                      # small metric tables (JSON/CSV) consumed by the plots
-│   │   ├── figures/                   # generated figures (PDF/PNG)
-│   │   └── README.md
-│   ├── cofolding-scripts/
-│   │   └── confidence-score-dist.py   # AF-M confidence-score distribution plot
-│   └── tango-scripts/
-│       └── plot.py                    # binding-affinity (ΔG) plots
-├── README.md
-└── .github/CODEOWNERS
+│   └── all_plots_scripts/             # ★ canonical figure + metric pipeline (Protocol 1–4)
+│       ├── plot_2x2_1bj1_optimal.py
+│       ├── plot_3x3_extended_b1000.py
+│       ├── plot_2x2_1dqj_optimal.py
+│       ├── plot_1x2_1dqj_optimal.py
+│       ├── generate_heatmap.py
+│       ├── fig_structural_descriptors_3x3.py
+│       ├── metric_generation_scripts/ # rebuild metric JSONs from raw PDB ensembles
+│       ├── data/                      # small metric tables (JSON/CSV) consumed by the plots
+│       ├── figures/                   # generated figures (PDF/PNG)
+│       └── README.md
+├── LICENSE
+└── README.md
 ```
 
 `all_plots_scripts/` is the authoritative, self-contained figure pipeline
-(it carries its own `data/` and `figures/`). The `cofolding-scripts/` and
-`tango-scripts/` helpers are retained for the confidence-score and
-binding-affinity panels respectively.
+(it carries its own `data/` and `figures/`). Every `.py` file carries an
+`SPDX-License-Identifier: MIT` header.
 
 ---
 
@@ -132,8 +125,16 @@ Discovery, 2024), DLPacker, and DockQ (Basu & Wallner, *PLOS ONE* 2016).
 
 ## License
 
-Code in this repository is licensed under the [MIT License](LICENSE). Data and
-structures on Zenodo are released under CC-BY-4.0.
+Copyright (c) 2026 SandboxAQ.
+
+Code in this repository is licensed under the [MIT License](LICENSE) — see the
+`LICENSE` file for the full text. Each source file carries an
+`SPDX-License-Identifier: MIT` header. The associated data and structural models
+deposited on Zenodo are released separately under CC-BY-4.0.
+
+This software is provided "as is", without warranty of any kind. It is released
+by SandboxAQ to support reproducibility of the accompanying publication and is
+not a supported product.
 
 ---
 
